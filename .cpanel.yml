@@ -1,0 +1,4 @@
+---
+deployment:
+  tasks:
+    - '/bin/test -f "$HOME/public_html/voltagemediation/index.html" && /bin/cp index.html "$HOME/public_html/voltagemediation/index.html"'
