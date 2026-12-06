@@ -6,12 +6,17 @@
   <title>Voltage Mediation — Andy Jenkinson</title>
   <style>
     body { font-family: Arial, Helvetica, sans-serif; line-height: 1.5; margin: 0; padding: 0; color:#111; background:#fff; }
+    * { box-sizing: border-box; }
     .wrap { max-width: 980px; margin: 0 auto; padding: 24px; }
     h1, h2, h3 { line-height: 1.2; }
     h1 { margin: 0 0 8px 0; }
     .sub { color:#444; margin: 0 0 18px 0; }
     .nav { border-top:1px solid #ddd; border-bottom:1px solid #ddd; padding: 10px 0; margin: 18px 0 24px; }
-    .nav a { margin-right: 14px; }
+    .nav { display: flex; flex-wrap: wrap; gap: 8px 14px; }
+    .nav a { margin-right: 0; }
+    .grid > div { min-width: 0; }
+    a:focus-visible { outline: 2px solid #0a4cff; outline-offset: 3px; }
+    @media(max-width: 520px) { .wrap { padding: 16px; } }
     .grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
     @media(min-width: 900px){ .grid { grid-template-columns: 1.2fr 0.8fr; } }
     .box { border:1px solid #ddd; padding: 14px; }
@@ -42,6 +47,7 @@
       <a href="#system">System</a>
       <a href="#phases">Phases</a>
       <a href="#development">Development</a>
+      <a href="#parallel-research">Parallel research</a>
       <a href="#media">Media</a>
       <a href="#press">Press</a>
       <a href="#contact">Contact</a>
@@ -173,6 +179,28 @@
 
         <div class="hr"></div>
 
+        <h2 id="parallel-research">Parallel research — Game Boy Advance</h2>
+        <div class="box">
+          <p>
+            Alongside Voltage Mediation, I have developed four related musical instruments for the Music Thing Modular Workshop
+            Computer and original Nintendo Game Boy Advance hardware. Custom software is loaded through the console's link port,
+            establishing a two-way exchange of musical control data between the handheld and Eurorack without modifying the console.
+          </p>
+          <ul class="list-tight">
+            <li><a href="https://github.com/uglifruit/89_GBA">GBA PSG Voice</a> — voltage-controlled synthesis using the console's four native sound channels.</li>
+            <li><a href="https://github.com/uglifruit/GBA_FM">GBA FM Voice</a> — real-time two- or four-operator FM synthesis.</li>
+            <li><a href="https://github.com/uglifruit/GBA-Music-Mangle">GBA Music Mangle</a> — modular manipulation of music stored on original game cartridges.</li>
+            <li><a href="https://github.com/uglifruit/GBA-Samples">GBA Samples</a> — two-voice playback of samples directly from compatible game cartridges.</li>
+          </ul>
+          <p>
+            These instruments extend the broader investigation into how historical computing architectures can acquire new musical
+            roles through voltage-controlled interaction. They are a complementary research strand, rather than a phase of the
+            ZX Spectrum-focused Voltage Mediation project.
+          </p>
+          <p class="small"><a href="../andy/#gba">Read more: Reimagining the Game Boy Advance</a></p>
+        </div>
+        <div class="hr"></div>
+
         <h2 id="media">Media</h2>
 
         <div class="box" style="margin-bottom:18px;">
@@ -221,7 +249,7 @@
           <p class="small">
             <strong>Press enquiries</strong> 
                 <ul class="list-tight">
-                    <li>Email <a href="mailto:andyulgifruit@hotmail.com">andyuglifruit@hotmail.com</a></li>
+                    <li>Email <a href="mailto:andyuglifruit@hotmail.com">andyuglifruit@hotmail.com</a></li>
                     <li>Telephone (+44) 7722861387</li>
                     </ul>
 
@@ -233,7 +261,7 @@
       <p>
         <strong>Andy Jenkinson</strong> is a UK-based sound artist working with legacy computing systems, modular synthesis and
         experimental sound. His practice centres on constraint-driven composition and hybrid digital–analogue systems, often using
-        the 1982 Sinclair ZX Spectrum as a programmable 1-bit instrument.
+        the 1982 Sinclair ZX Spectrum as a programmable 1-bit instrument, alongside original Game Boy Advance hardware reimagined as a family of modular-controlled musical instruments.
       </p>
         <h3>What I make</h3>
         <p>
@@ -244,8 +272,9 @@
         
         <a href="https://butterflypolite.com/art/AndyJenkinsonArtist.pdf">Artist CV (PDF)</a>
       <p class="small">
-        Selected: Teletext Art Installations (Machina Bristronica, 2025) - ZX Spectrum Sound Installation (LCB Depot, 2025) - Dyski Radio Music Residency (2025) - The Machine That Says No, EMF Camp lecture-performance (2026)
+        Selected: Teletext Art Installations (Machina Bristronica, 2025) - ZX Spectrum Sound Installation (LCB Depot, 2025) - Dyski Radio Music Residency (2025) - The Machine That Says No, EMF Camp lecture-performance (2026).
       </p>
+      <p class="small"><strong>Forthcoming:</strong> COMPUTALA 2027 — live performance. <a href="../andy/#performances">Artist portfolio and performance details</a>.</p>
     </section>
 
 
@@ -291,11 +320,12 @@
         <div class="box" id="contact">
           <p class="small"><strong>Contact</strong></p>
           <p class="small">
-            Email: <a href="mailto:andyulgifruit@hotmail.com">andyuglifruit@hotmail.com</a><br>
+            Email: <a href="mailto:andyuglifruit@hotmail.com">andyuglifruit@hotmail.com</a><br>
             Telephone (+44) 7722861387<br>
-            Website: <a href="https://butterflypolite.com/arts/" target="_blank" rel="noopener">butterflypolite.com/arts</a><br>
+            Artist portfolio: <a href="../andy/">butterflypolite.com/andy/</a><br>
+            Installation: <a href="../arts/">Executable Structures</a><br>
             Instagram: <a href="https://www.instagram.com/uglifruity/" target="_blank" rel="noopener">uglifruity</a>
-            YouTube: <a href="https://www.youtube.com/@uglifruity" target="_blank" rel="noopener">@uglifruty</a>
+            YouTube: <a href="https://www.youtube.com/@uglifruity" target="_blank" rel="noopener">@uglifruity</a>
           </p>
           <p class="small muted">
             PDF pack / dossier: <a href="VoltageMediation-ProjectDossier.pdf" target="_blank" rel="noopener">download</a>
