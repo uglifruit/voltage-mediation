@@ -41,6 +41,7 @@
       <a href="#question">Research Question</a>
       <a href="#system">System</a>
       <a href="#phases">Phases</a>
+      <a href="#development">Development</a>
       <a href="#media">Media</a>
       <a href="#press">Press</a>
       <a href="#contact">Contact</a>
@@ -67,7 +68,7 @@
             <li>Documentation + written reflection (methods, findings, limitations)</li>
           </ul>
           <p class="small muted">
-            This page is a working project hub for partners, festivals and funders. (Last updated: <strong>20/02/26</strong>)
+            This page is a working project hub for partners, festivals and funders. (Last updated: <strong>06/12/26</strong>)
           </p>
         </div>
 
@@ -101,9 +102,11 @@
           </p>
         </div>
 
-        <h2 id="phases">Phases (4 months)</h2>
+        <h2 id="phases">Research &amp; Development Phases</h2>
+        <p class="small muted">Phase 0 establishes a working proof of concept; the original four-month research programme comprises Phases 1–4.</p>
         <ul class="list-tight">
-          <li><strong>Phase 1 — System Prototyping</strong>: interface refinement; stability &amp; drift threshold testing; bidirectional control structures</li>
+          <li><strong>Phase 0 — Emulated ZX Spectrum within Eurorack</strong>: working proof of concept using the Music Thing Modular Workshop Computer (<a href="#phase-zero">WorkshopZX</a>)</li>
+          <li><strong>Phase 1 — System Prototyping</strong>: interface development now underway with Quazar; stability &amp; drift threshold testing; bidirectional control structures</li>
           <li><strong>Phase 2 — Spatial &amp; Compositional Development</strong>: multichannel/diffusion experiments; lecture-performance structure</li>
           <li><strong>Phase 3 — Public Development Sharings</strong>: two informal sharings + discussion (partner venues in principle)</li>
           <li><strong>Phase 4 — Refinement &amp; Documentation</strong>: consolidate portable prototype; film documentation; publish written reflection</li>
@@ -111,7 +114,70 @@
 
         <div class="hr"></div>
 
+        <h2 id="development">Development</h2>
+        <p class="small muted">Project progress — independently funded preliminary research and development, 2026.</p>
+
+        <div class="box">
+          <h3 id="phase-zero">Phase 0 — A ZX Spectrum inside Eurorack</h3>
+          <p>
+            WorkshopZX is the first practical implementation of Voltage Mediation: a program card for the Music Thing Modular
+            Workshop System Computer which places an emulated ZX Spectrum within a Eurorack system.
+            It provides a working environment for exploring bidirectional interaction between Z80 software and voltage-controlled synthesis.
+          </p>
+          <p>
+            Gates and control voltages can be mapped to keyboard or joystick inputs, or made available as data to a Spectrum program.
+            Conversely, the beeper, border colour, AY sound and even the contents of a selected memory location can be exposed as pulse,
+            audio or control-voltage outputs. Programs written in BASIC or Z80 assembly can therefore participate directly in a modular patch.
+          </p>
+          <p>
+            Of particular interest is the possibility of a feedback loop: voltages influence the behaviour of a program, whose computational
+            state can in turn influence the voltages in the modular system. Although the Spectrum is emulated at this stage, the interaction
+            with the modular is physical. This provides a practical testbed for the project's central research question before moving to original hardware.
+          </p>
+          <ul class="list-tight">
+            <li><a href="https://github.com/uglifruit/WorkshopZX" target="_blank" rel="noopener">WorkshopZX — source code, technical documentation and credits</a></li>
+            <li><a href="https://youtu.be/cyffn9YwBH0" target="_blank" rel="noopener">WorkshopZX — video demonstration</a></li>
+          </ul>
+        </div>
+
+        <div class="box" style="margin-top:18px;">
+          <h3 id="hardware-development">Phase 1 — Dedicated hardware interface</h3>
+          <p class="small muted">December 2026 — hardware design in progress</p>
+          <p>
+            Following the emulated proof of concept, development of dedicated interface hardware for physical ZX Spectrum / Z80-based
+            systems has begun in collaboration with Colin Piggot of Quazar, a specialist in expansion hardware for the SAM Coupé,
+            ZX Spectrum and RC2014-compatible computers.
+          </p>
+          <ul class="list-tight">
+            <li><strong>DIGI-8</strong> — an eight-bit digital input/output interface with eight inputs, eight outputs, individual status indicators and selectable I/O addressing. The PCB design has been produced.</li>
+            <li><strong>ANA-2</strong> — a companion interface with two analogue-to-digital and two digital-to-analogue channels, currently in the design stage.</li>
+          </ul>
+          <p>
+            Together, the interfaces are intended to enable the two-way exchange of timing signals, gates and continuously varying control
+            voltages between physical computing hardware and Eurorack, subject to appropriate electrical interfacing and testing.
+            Unlike Phase 0, the next stage will allow the research to examine the timing and behaviour of physical Z80 hardware.
+          </p>
+          <p>
+            Preliminary hardware development is being undertaken through independent investment. The subsequent compositional research,
+            system testing and public development sharings remain part of the proposed research programme.
+          </p>
+          <p class="small"><a href="https://2014.samcoupe.com/" target="_blank" rel="noopener">Quazar — Colin Piggot's expansion hardware and custom design work</a></p>
+        </div>
+
+        <div class="hr"></div>
+
         <h2 id="media">Media</h2>
+
+        <div class="box" style="margin-bottom:18px;">
+          <h3>The Machine That Says No: 1-Bit Music on the ZX Spectrum</h3>
+          <p class="small muted">Electromagnetic Field (EMF Camp), Arcade Workshop — 18 July 2026</p>
+          <p>
+            A lecture-performance using original ZX Spectrum hardware to explore how pitch, rhythm, timbre and apparent polyphony can
+            emerge from a single binary sound output. Demonstrations of Z80 timing, pulse-width techniques and data used as sound
+            establish the compositional context for Voltage Mediation and its interest in technological constraint.
+          </p>
+          <p><a href="https://media.ccc.de/v/emf2026-157-1-the-machine-that-says-no-1-bit-music-on-the-zx-spectrum" target="_blank" rel="noopener">Watch the full recorded talk (23 minutes)</a></p>
+        </div>
 
         <div class="box">
           <p class="small"><strong>Instagram</strong></p>
@@ -171,7 +237,7 @@
         
         <a href="https://butterflypolite.com/art/AndyJenkinsonArtist.pdf">Artist CV (PDF)</a>
       <p class="small">
-        Selected: Teletext Art Installations (Machina Bristronica, 2025) - ZX Spectrum Sound Installation (LCB Depot, 2025) - Dyski Radio Music Residency (2025)
+        Selected: Teletext Art Installations (Machina Bristronica, 2025) - ZX Spectrum Sound Installation (LCB Depot, 2025) - Dyski Radio Music Residency (2025) - The Machine That Says No, EMF Camp lecture-performance (2026)
       </p>
     </section>
 
